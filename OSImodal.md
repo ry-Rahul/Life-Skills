@@ -11,11 +11,11 @@ The OSI Model describes how information moves through a network in 7 layers, whe
 ## 2. Data Link Layer
 - **What it does:** Ensures data arrives at the correct device on the local network via MAC addresses.
 - **Analogy:** Similar to ringing the right apartment doorbell.
-
+ 
 ## 3. Network Layer
 - **What it does:** Determines the most appropriate path for data across networks via IP addresses.
 - **Analogy:** Similar to the postal system determining the route for your letter.
-
+adfasdf
 ## 4. Transport Layer
 - **What it does:** Guarantees complete and error-free delivery. Employs TCP (accurate, in order) or UDP (quick, no re-check).
 - **Example:** Video streaming using TCP, live video calls using UDP.
